@@ -33,8 +33,8 @@ Create a virtual environment and install dependencies. If you're on an NVIDIA GP
 
 ```bash
 python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
+#Windows: .venv\Scripts\activate
+#macOS/Linux: source .venv/bin/activate
 
 pip install torch --index-url [https://download.pytorch.org/whl/cu128](https://download.pytorch.org/whl/cu128)
 pip install -r requirements.txt
