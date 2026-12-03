@@ -1,4 +1,4 @@
-# Bad Apple!! — But My AI Overfits It Live (SIREN)
+# Bad Apple!! - But My AI Overfits It Live (SIREN)
 
 This project reconstructs **Bad Apple!!** frame-by-frame by forcing a tiny neural network to overfit one frame at a time while the music messes with its training loop.
 
