@@ -1,0 +1,6 @@
+torch>=2.15.0
+torchvision
+librosa>=1.0.1
+opencv-python
+imageio[ffmpeg]
+tqdm
