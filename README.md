@@ -8,7 +8,7 @@ Most AI reconstruction models use storing pixels or playing back video to recons
 
 ## How it works
 
-Standard ReLU networks often create blurry messes that go beyond the point of recognition for videos that are sharp black and white like Bad Apple!!. Swapping in periodic sine activations ($\sin(\omega_0 \cdot Wx + b)$) lets my small network lock onto crisp outlines within just 14 gradient steps per frame (I could of done 20 gradients that would of created more explosive bass reactions but I valued render time).
+Standard ReLU networks often create blurry messes that go beyond the point of recognition for videos that are sharp black and white like Bad Apple!!. Swapping in periodic sine activations (`sin(ω₀ · Wx + b)`) lets my small network lock onto crisp outlines within just 14 gradient steps per frame (I could of done 20 gradients that would of created more explosive bass reactions but I valued render time).
 
 To tie the visuals to the track, `librosa` pulls onset strength and RMS energy from the audio ahead of time. Those values scale the training dynamics per frame. This makes quiet sections settle cleanly, while drum hits and transitions kick the weights around.
 
